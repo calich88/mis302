@@ -1,0 +1,11 @@
+Customer_ID,Gender,Age,Region,Income_Level,Ad_Channel,Product_Category,Ad_Clicked,Purchase_Amount
+1,Male,25,North,High,Social Media,Clothing,1,120
+2,Female,34,South,Medium,Email,Electronics,0,0
+3,Female,29,East,Low,TV,Groceries,1,50
+4,Male,40,West,Medium,Social Media,Clothing,1,200
+5,Female,31,North,High,Radio,Accessories,0,0
+6,Male,22,East,Low,Email,Groceries,0,0
+7,Female,27,South,Medium,TV,Electronics,1,350
+8,Male,35,West,Low,Radio,Accessories,0,0
+9,Female,30,North,Medium,Social Media,Clothing,1,180
+10,Male,28,East,High,TV,Groceries,1,75
